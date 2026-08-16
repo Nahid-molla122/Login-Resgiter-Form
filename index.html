@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Register Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="forms">
+            <!-- Login Form -->
+             <div class="form">
+                <h2>Login Form</h2>
+                <div class="input-box">
+                    <input type="email" placeholder="">
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="">
+                    <label>Password</label>
+                </div>
+
+                <button>Login</button>
+
+                <div class="toggle">
+                    Don't Have an account? <span onclick="toggleForm()">Register</span>
+                </div>
+             </div>
+
+                       <!-- Register Form -->
+             <div class="form">
+                <h2>Register Form</h2>
+
+                <div class="input-box">
+                    <input type="text" placeholder=" ">
+                    <label>Full Name</label>
+                </div>
+
+                <div class="input-box">
+                    <input type="email" placeholder="">
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="">
+                    <label>Password</label>
+                </div>
+
+                <button>Register</button>
+
+                <div class="toggle">
+                    Already have an account? <span onclick="toggleForm()">Login</span>
+                </div>
+             </div>
+        </div>
+
+        
+    </div>
+
+
+    <script>
+        function toggleForm() {
+            document.getElementById('container').classList.toggle('active')
+        }
+    </script>
+</body>
+</html>
